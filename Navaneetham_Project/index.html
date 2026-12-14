@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>ARZIN AI - Job Portal</title>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <h1>ARZIN AI</h1>
+            <h2>Job Application Portal</h2>
+            <p>Find Your Dream Job</p>
+        </header>
+        <nav>
+            <a href="#jobs">Jobs</a>
+            <a href="#application">Apply Now</a>
+            <a href="#application">My Applications</a>
+        </nav>
+        <main>
+            <section id="jobs">
+                <h2>Available Jobs</h2>
+                <input type="text" id="searchInput" placeholder="Search jobs...">
+                 <select id="categoryFilter">
+                <option value="All">All</option>
+                <option value="IT">IT</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Design">Design</option>
+                <option value="Finance">Finance</option>
+            </select>
+            <div id="jobList"></div>
+            <p id="noJobs"></p>
+            </section>
+            <section id="jobDetails">
+                <h2>Job Details</h2>
+                <p id="detailsText">Select a job to see the details.</p>
+            </section>
+            <section id="application">
+                <h2>Apply for a job</h2>
+                <form id="applicationForm">
+                   <label>Name</label>
+                    <input type="text" id="name" placeholder="Enter Your Name">
+                    <small id="nameError"></small>
+                    <label>Email</label>
+                    <input type="text" id="email" placeholder="Enter Your Email">
+                    <small id="emailError"></small>
+                    <label>Phone Number</label>
+                    <input type="text" id="phone" placeholder="Enter Your Phone Number">
+                    <small id="phoneError"></small>
+                    <label>Select Job</label>
+                    <select id="jobSelect">
+                        <option value="Select a job"></option>
+                    </select>
+                    <small id="jobError"></small>
+                    <label>Qualification</label>
+                    <input type="text" id="qualification" placeholder="Enter Your Qualification">
+                    <small id="qualificationError"></small>
+                    <label>Cover Note</label>
+                    <textarea id="coverNote" placeholder="Write About Yourself"></textarea>
+                    <small id="coverError"></small>
+                    <button type="submit">Submit Application</button>
+                </form>
+            </section>
+            <section id="confirmation">
+                <h2>Application Confirmation</h2>
+                <p id="confirmationText"></p>
+            </section>
+            <section id="application">
+                <h2>My Application</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>S.No</th><th>Name</th><th>Email</th><th>Job</th><th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="applicationList"></tbody>
+                </table>
+            </section>
+        </main>
+        <footer>
+            <p>ARZIN AI | Empowering Intelligence</p>
+        </footer>
+    </body>
+</html>
